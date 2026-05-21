@@ -111,9 +111,7 @@ public class FibonacciHeap {
     public void delete(Node node) {
         if (node == null || minNode == null) return;
 
-        // Уменьшаем ключ до минимального
         decreaseKey(node, Integer.MIN_VALUE + 1);
-        // Извлекаем минимум
         extractMin();
         operationCount++;
     }
